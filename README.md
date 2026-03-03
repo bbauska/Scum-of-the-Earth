@@ -14,3 +14,5 @@ Eliminate constitutional rules and laws.
 Attack the arts.
 Desicrating Lincoln and MLK memorials.
 
+Pete Hegseth, dept of defense (war according to him). A Pussy.
+
